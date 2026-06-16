@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Working on OOZO, a full-stack food delivery app using React Native, Next.js & PostgreSQL<br>🌱 Learning AI, data engineering & scalable system design<br>👯 Open to collaborating on AI-powered & full-stack projects<br>💬 Ask me about Python, React, Django, Flask, ML & APIs<br>⚡ Fun fact: I enjoy building AI-driven solutions with modern UI/UX
+🔭 Working on ShopSense, a full-stack food delivery app using React Native, Next.js & PostgreSQL<br>🌱 Learning AI, data engineering & scalable system design<br>👯 Open to collaborating on AI-powered & full-stack projects<br>💬 Ask me about Python, React, Django, Flask, ML & APIs<br>⚡ Fun fact: I enjoy building AI-driven solutions with modern UI/UX
 
 
 ## 🌐 Socials:
